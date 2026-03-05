@@ -1,0 +1,103 @@
+{
+  "general": {
+    "appName": "CountX",
+    "loading": "Loading...",
+    "retry": "Retry"
+  },
+  "error": {
+    "title": "An Error Occurred"
+  },
+  "update": {
+    "required": "Update Required",
+    "message": "Please update to the latest version to continue using the app.",
+    "button": "Update"
+  },
+  "home": {
+    "title": "My Counters",
+    "settings": "Settings",
+    "addCounter": "Add Counter",
+    "emptyTitle": "No counters yet",
+    "emptySubtitle": "Tap + to create your first counter",
+    "allGroups": "All",
+    "deleteConfirmTitle": "Delete Counter",
+    "deleteConfirmMessage": "This counter will be permanently deleted. Are you sure?"
+  },
+  "counter": {
+    "reset": "Reset",
+    "undo": "Undo",
+    "targetReached": "Target Reached!",
+    "resetConfirmTitle": "Reset Counter",
+    "resetConfirmMessage": "The counter value will be reset to zero. Are you sure?",
+    "settings": "Settings"
+  },
+  "counterSettings": {
+    "createTitle": "New Counter",
+    "editTitle": "Edit Counter",
+    "name": "Counter Name",
+    "nameHint": "e.g. SubhanAllah, Push-ups, Customers...",
+    "color": "Color",
+    "group": "Group",
+    "groupHint": "e.g. Prayer, Sports, Work",
+    "target": "Target",
+    "targetHint": "Target value (optional)",
+    "stepSize": "Step Size",
+    "save": "Save",
+    "noTarget": "No Target",
+    "custom": "Custom",
+    "noGroup": "No Group",
+    "newGroup": "New Group",
+    "newGroupHint": "Enter group name"
+  },
+  "settings": {
+    "title": "Settings",
+    "appearance": "Appearance",
+    "theme": "Theme",
+    "chooseTheme": "Choose Theme",
+    "themeMode": "Theme Mode",
+    "themeModeSystem": "System",
+    "themeModeLight": "Light",
+    "themeModeDark": "Dark",
+    "appTheme": "App Theme",
+    "backgroundAnimation": "Background Animation",
+    "language": "Language",
+    "support": "Support",
+    "contactUs": "Contact Us",
+    "rateApp": "Rate App",
+    "aboutTitle": "About",
+    "about": "About",
+    "legalAndPolicies": "Legal & Policies",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "kvkkClarification": "KVKK Clarification Text",
+    "consentDeclaration": "Consent Declaration",
+    "acceptableUsePolicy": "Acceptable Use Policy",
+    "refundPolicy": "Refund Policy",
+    "copyrightNotice": "Copyright Notice",
+    "version": "Version",
+    "soundVibration": "Sound & Vibration",
+    "sound": "Sound Effect",
+    "vibration": "Vibration",
+    "keepScreenOn": "Keep Screen On",
+    "display": "Display"
+  },
+  "statistics": {
+    "title": "Statistics",
+    "todayCount": "Today",
+    "activeCounters": "Active Counters",
+    "streakDays": "Streak (Days)",
+    "totalCount": "Total",
+    "currentStreak": "Current Streak",
+    "longestStreak": "Longest Streak",
+    "activityTitle": "Activity Map",
+    "less": "Less",
+    "more": "More"
+  },
+  "onboarding": {
+    "step1Title": "Count Easily",
+    "step1Desc": "Start counting with a single tap. Fast, simple, and reliable.",
+    "step2Title": "Unlimited Counters",
+    "step2Desc": "Create as many counters as you want. Prayer, sports, work — track them all.",
+    "step3Title": "Reach Your Goal",
+    "step3Desc": "Set targets, track your progress. Every count brings you closer to your goal."
+  }
+}

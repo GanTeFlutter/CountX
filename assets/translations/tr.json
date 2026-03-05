@@ -1,0 +1,103 @@
+{
+  "general": {
+    "appName": "CountX",
+    "loading": "Yükleniyor...",
+    "retry": "Tekrar Dene"
+  },
+  "error": {
+    "title": "Bir Hata Oluştu"
+  },
+  "update": {
+    "required": "Güncelleme Gerekli",
+    "message": "Uygulamayı kullanmaya devam edebilmek için lütfen en son sürüme güncelleyin.",
+    "button": "Güncelle"
+  },
+  "home": {
+    "title": "Sayaçlarım",
+    "settings": "Ayarlar",
+    "addCounter": "Sayaç Ekle",
+    "emptyTitle": "Henüz sayaç yok",
+    "emptySubtitle": "İlk sayacını oluşturmak için + butonuna bas",
+    "allGroups": "Tümü",
+    "deleteConfirmTitle": "Sayacı Sil",
+    "deleteConfirmMessage": "Bu sayaç kalıcı olarak silinecek. Emin misiniz?"
+  },
+  "counter": {
+    "reset": "Sıfırla",
+    "undo": "Geri Al",
+    "targetReached": "Hedefe Ulaştın!",
+    "resetConfirmTitle": "Sayacı Sıfırla",
+    "resetConfirmMessage": "Sayaç değeri sıfırlanacak. Emin misiniz?",
+    "settings": "Ayarlar"
+  },
+  "counterSettings": {
+    "createTitle": "Yeni Sayaç",
+    "editTitle": "Sayacı Düzenle",
+    "name": "Sayaç Adı",
+    "nameHint": "Ör: Sübhanallah, Şınav, Müşteri...",
+    "color": "Renk",
+    "group": "Grup",
+    "groupHint": "Ör: İbadet, Spor, İş",
+    "target": "Hedef",
+    "targetHint": "Hedef değer (opsiyonel)",
+    "stepSize": "Artış Miktarı",
+    "save": "Kaydet",
+    "noTarget": "Hedef Yok",
+    "custom": "Özel",
+    "noGroup": "Grup Yok",
+    "newGroup": "Yeni Grup",
+    "newGroupHint": "Grup adı girin"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "appearance": "Görünüm",
+    "theme": "Tema",
+    "chooseTheme": "Tema Seçin",
+    "themeMode": "Tema Modu",
+    "themeModeSystem": "Sistem",
+    "themeModeLight": "Açık",
+    "themeModeDark": "Koyu",
+    "appTheme": "Uygulama Teması",
+    "backgroundAnimation": "Arka Plan Animasyonu",
+    "language": "Dil",
+    "support": "Destek",
+    "contactUs": "Bize Ulaşın",
+    "rateApp": "Uygulamayı Puanla",
+    "aboutTitle": "Hakkında",
+    "about": "Hakkında",
+    "legalAndPolicies": "Yasal & Politikalar",
+    "privacyPolicy": "Gizlilik Politikası",
+    "termsOfService": "Kullanım Koşulları",
+    "kvkkClarification": "KVKK Aydınlatma Metni",
+    "consentDeclaration": "Açık Rıza Beyanı",
+    "acceptableUsePolicy": "Kabul Edilebilir Kullanım Politikası",
+    "refundPolicy": "İade Politikası",
+    "copyrightNotice": "Telif Hakkı Bildirimi",
+    "version": "Sürüm",
+    "soundVibration": "Ses & Titreşim",
+    "sound": "Ses Efekti",
+    "vibration": "Titreşim",
+    "keepScreenOn": "Ekranı Açık Tut",
+    "display": "Görünüm"
+  },
+  "statistics": {
+    "title": "İstatistikler",
+    "todayCount": "Bugün",
+    "activeCounters": "Aktif Sayaç",
+    "streakDays": "Seri (Gün)",
+    "totalCount": "Toplam",
+    "currentStreak": "Mevcut Seri",
+    "longestStreak": "En Uzun Seri",
+    "activityTitle": "Aktivite Haritası",
+    "less": "Az",
+    "more": "Çok"
+  },
+  "onboarding": {
+    "step1Title": "Kolayca Say",
+    "step1Desc": "Tek dokunuşla sayma işlemini başlat. Hızlı, basit ve güvenilir.",
+    "step2Title": "Sınırsız Sayaç",
+    "step2Desc": "İstediğin kadar sayaç oluştur. İbadet, spor, iş — hepsini takip et.",
+    "step3Title": "Hedefe Ulaş",
+    "step3Desc": "Hedef belirle, ilerlemeni izle. Her sayaç seni hedefe yaklaştırır."
+  }
+}
