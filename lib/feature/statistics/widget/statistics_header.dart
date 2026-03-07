@@ -19,7 +19,6 @@ class StatisticsHeader extends StatelessWidget {
   Widget build(BuildContext context) {
     return Card(
       margin: const EdgeInsets.symmetric(
-        horizontal: AppPaddings.l,
         vertical: AppPaddings.s,
       ),
       child: Padding(

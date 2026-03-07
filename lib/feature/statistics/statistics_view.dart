@@ -23,56 +23,57 @@ class StatisticsView extends StatelessWidget {
           title: Text(LocaleKeys.statistics_title.tr()),
         ),
         body: SafeArea(
+          top: false,
+          bottom: false,
           child: BlocBuilder<StatisticsCubit, StatisticsState>(
             builder: (context, state) {
-              return SingleChildScrollView(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const SizedBox(height: AppPaddings.s),
-                    BlocSelector<StatisticsCubit, StatisticsState,
-                        (Map<String, String>, String?)>(
-                      selector: (state) => (
-                        state.counterNames,
-                        state.selectedCounterId,
-                      ),
-                      builder: (context, data) {
-                        final counterNames = data.$1;
-                        final selectedCounterId = data.$2;
-                        if (counterNames.isEmpty) {
-                          return const SizedBox.shrink();
-                        }
-                        return _CounterFilterChips(
-                          counterNames: counterNames,
-                          selectedCounterId: selectedCounterId,
-                        );
-                      },
+              return Align(
+                alignment: Alignment.topCenter,
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 600),
+                  child: SingleChildScrollView(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: AppPaddings.l,
                     ),
-                    const SizedBox(height: AppPaddings.s),
-                    StatisticsHeader(
-                      totalAllTime: state.totalAllTime,
-                      currentStreak: state.currentStreak,
-                      longestStreak: state.longestStreak,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        const SizedBox(height: AppPaddings.s),
+                        BlocSelector<StatisticsCubit, StatisticsState,
+                            (Map<String, String>, String?)>(
+                          selector: (state) => (
+                            state.counterNames,
+                            state.selectedCounterId,
+                          ),
+                          builder: (context, data) {
+                            final counterNames = data.$1;
+                            final selectedCounterId = data.$2;
+                            if (counterNames.isEmpty) {
+                              return const SizedBox.shrink();
+                            }
+                            return _CounterFilterChips(
+                              counterNames: counterNames,
+                              selectedCounterId: selectedCounterId,
+                            );
+                          },
+                        ),
+                        const SizedBox(height: AppPaddings.s),
+                        StatisticsHeader(
+                          totalAllTime: state.totalAllTime,
+                          currentStreak: state.currentStreak,
+                          longestStreak: state.longestStreak,
+                        ),
+                        const SizedBox(height: AppPaddings.l),
+                        Text(
+                          LocaleKeys.statistics_activityTitle.tr(),
+                          style: Theme.of(context).textTheme.titleMedium,
+                        ),
+                        const SizedBox(height: AppPaddings.s),
+                        HeatMapCalendar(dailyCounts: state.dailyCounts),
+                        const SizedBox(height: AppPaddings.xxl),
+                      ],
                     ),
-                    const SizedBox(height: AppPaddings.l),
-                    Padding(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: AppPaddings.l,
-                      ),
-                      child: Text(
-                        LocaleKeys.statistics_activityTitle.tr(),
-                        style: Theme.of(context).textTheme.titleMedium,
-                      ),
-                    ),
-                    const SizedBox(height: AppPaddings.s),
-                    Padding(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: AppPaddings.l,
-                      ),
-                      child: HeatMapCalendar(dailyCounts: state.dailyCounts),
-                    ),
-                    const SizedBox(height: AppPaddings.xxl),
-                  ],
+                  ),
                 ),
               );
             },
@@ -99,7 +100,6 @@ class _CounterFilterChips extends StatelessWidget {
       height: 40,
       child: ListView(
         scrollDirection: Axis.horizontal,
-        padding: const EdgeInsets.symmetric(horizontal: AppPaddings.l),
         children: [
           ChoiceChip(
             label: Text(LocaleKeys.home_allGroups.tr()),

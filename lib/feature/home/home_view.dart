@@ -75,9 +75,11 @@ class HomeView extends StatelessWidget {
                 if (filtered.isEmpty) return const EmptyState();
                 final cubit = context.read<HomeCubit>();
                 return ReorderableListView.builder(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: AppPaddings.l,
-                    vertical: AppPaddings.s,
+                  padding: const EdgeInsets.only(
+                    left: AppPaddings.l,
+                    right: AppPaddings.l,
+                    top: AppPaddings.s,
+                    bottom: 120,
                   ),
                   itemCount: filtered.length,
                   onReorder: cubit.reorderCounters,
